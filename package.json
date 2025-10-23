@@ -1,0 +1,17 @@
+{
+  "name": "emoji-storyteller-mcp",
+  "version": "1.0.0",
+  "description": "A silly MCP server that tells stories entirely through emojis! 🎭✨",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["mcp", "emoji", "stories", "silly", "fun"],
+  "author": "You",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

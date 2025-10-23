@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "emoji-storyteller": {
+      "command": "node",
+      "args": ["/path/to/emoji-storyteller/index.js"],
+      "description": "🎭 A silly MCP server that tells stories entirely through emojis!"
+    }
+  }
+}
